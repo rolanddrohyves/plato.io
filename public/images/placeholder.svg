@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" preserveAspectRatio="xMidYMid meet">
+  <rect width="240" height="180" fill="#e5e7eb"/>
+  <path d="M40 60 L80 120 H160 L200 60 Z" fill="#d1d5db"/>
+  <circle cx="120" cy="80" r="18" fill="#9ca3af"/>
+  <text x="120" y="160" fill="#6b7280" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Placeholder</text>
+</svg>
